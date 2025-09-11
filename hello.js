@@ -7,5 +7,5 @@ function clearDisplay(){
     display.value = "";
 }
 function calculate(){
-    display.value = eval(display.value)
+    display.value = Math.floor(eval(display.value))
 }
